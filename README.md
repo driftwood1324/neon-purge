@@ -8,7 +8,7 @@ A stylish single-file 3D first-person shooter built with [three.js](https://thre
 
 ## ▶ Play
 
-**[Play it live](https://USERNAME.github.io/neon-purge/)** *(replace `USERNAME` once GitHub Pages is enabled)*
+**[▶ Play it live](https://driftwood1324.github.io/neon-purge/)**
 
 Or run locally — just open `index.html` in any modern browser. three.js loads from a CDN, so you need an internet connection on first launch.
 
